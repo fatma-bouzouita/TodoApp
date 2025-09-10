@@ -14,25 +14,22 @@ const InputTodo = () => {
 
         try {
             const body = {description};
-            const response = await fetch("http://localhost:3000/todos",{
+            const response = await fetch("http://localhost:5000/todos",{
                 method:"POST",
                 headers:{"Content-Type":"application/json"},
                 body:JSON.stringify(body)
             });
             console.log(response);
-            window.location = "/"; // once the input is taken then it will refresh and set the location as 3000/
+            window.location = "/"; // once the input is taken then it will refresh and set the location as 5000/
         } catch (error) {
             console.log(error.message);
             
         }
     }
 
-<<<<<<< HEAD
 
 
 
-=======
->>>>>>> 44cbf94 (updated)
   return (
     <Fragment>
        <h1 className='text-center mt-5'>PERN Todo List</h1>
