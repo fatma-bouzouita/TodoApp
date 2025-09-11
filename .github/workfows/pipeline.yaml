@@ -1,7 +1,8 @@
 name: Pipeline
-trigger:
-  events:
-    - push
+on:
+  push:
+    branches:
+      - main 
 jobs:
   build-and-push-client-image:
     name: Push frontend Docker image to Docker Hub
